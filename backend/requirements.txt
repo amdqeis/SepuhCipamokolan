@@ -37,3 +37,4 @@ watchdog
 Werkzeug
 dotenv
 psycopg2-binary
+gunicorn
