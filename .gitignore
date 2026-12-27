@@ -47,3 +47,13 @@ backend/venv/
 
 usrename-password.txt
 /frontend/deploy.sh
+
+# AI assistant & local tooling
+.agent/
+.agents/
+AGENTS.md
+CLAUDE.md
+memori.md
+
+# Python virtualenv
+backend/.venv/
